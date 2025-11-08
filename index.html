@@ -69,6 +69,21 @@
                 <dd>Years building for commerce</dd>
               </div>
             </dl>
+
+            <div class="hero-trust" aria-label="Trusted by Shopify merchants">
+              <p>Trusted by founders in footwear, beauty &amp; lifestyle</p>
+              <ul class="hero-trust-logos">
+                <li aria-label="Shopify Partner">
+                  <span class="badge">Shopify Partner</span>
+                </li>
+                <li aria-label="Klaviyo Expert">
+                  <span class="badge">Klaviyo Expert</span>
+                </li>
+                <li aria-label="Hydrogen specialist">
+                  <span class="badge">Hydrogen Specialist</span>
+                </li>
+              </ul>
+            </div>
           </div>
 
           <div class="hero-portrait">
@@ -213,6 +228,75 @@
         </div>
       </section>
 
+      <!-- Stack Carousel -->
+      <section id="stack" aria-labelledby="stack-title">
+        <div class="section-heading">
+          <h2 id="stack-title">Tech stack in action</h2>
+          <p class="section-subtitle">
+            See how my toolkit translates into measurable outcomes across different Shopify builds.
+          </p>
+        </div>
+
+        <div class="stack-carousel" role="region" aria-labelledby="stack-title">
+          <button class="carousel-control prev" type="button" aria-label="Previous case">
+            ‹
+          </button>
+          <div class="carousel-viewport" tabindex="0">
+            <div class="carousel-track">
+              <article class="carousel-card" aria-label="Hydrogen storefronts">
+                <header>
+                  <h3>Hydrogen storefronts</h3>
+                  <p class="carousel-pill">Headless builds</p>
+                </header>
+                <p>
+                  React-powered Hydrogen storefront with server components, optimized checkout handoff, and localized content
+                  routing.
+                </p>
+                <ul class="carousel-metrics">
+                  <li><strong>+34%</strong> faster page transitions</li>
+                  <li><strong>1.2s</strong> average LCP on mobile</li>
+                </ul>
+                <pre aria-label="Key snippet"><code>const cart = await store.cart.create();</code></pre>
+              </article>
+
+              <article class="carousel-card" aria-label="Conversion automation">
+                <header>
+                  <h3>Klaviyo automation</h3>
+                  <p class="carousel-pill">Lifecycle flows</p>
+                </header>
+                <p>
+                  Lifecycle email + SMS automations driven by event triggers, personalized product blocks, and A/B tested subject
+                  lines.
+                </p>
+                <ul class="carousel-metrics">
+                  <li><strong>+21%</strong> repeat purchases</li>
+                  <li><strong>35%</strong> average flow open rate</li>
+                </ul>
+                <pre aria-label="Key snippet"><code>{% if customer.tags contains "VIP" %} ... {% endif %}</code></pre>
+              </article>
+
+              <article class="carousel-card" aria-label="Theme performance">
+                <header>
+                  <h3>Theme optimization</h3>
+                  <p class="carousel-pill">Performance sprints</p>
+                </header>
+                <p>
+                  Lighthouse-focused audit covering liquid refactors, asset compression, and predictive search enhancements.
+                </p>
+                <ul class="carousel-metrics">
+                  <li><strong>92</strong> performance score post-launch</li>
+                  <li><strong>-47%</strong> bundle size reduction</li>
+                </ul>
+                <pre aria-label="Key snippet"><code>requestIdleCallback(preloadRecommendations);</code></pre>
+              </article>
+            </div>
+          </div>
+          <button class="carousel-control next" type="button" aria-label="Next case">
+            ›
+          </button>
+        </div>
+      </section>
+
       <!-- Projects -->
       <section id="projects" aria-labelledby="projects-title">
         <div class="section-heading">
@@ -265,6 +349,43 @@
         </div>
       </section>
 
+      <!-- Resources -->
+      <section id="resources" aria-labelledby="resources-title">
+        <div class="section-heading">
+          <h2 id="resources-title">Latest resources for merchants</h2>
+          <p class="section-subtitle">
+            Articles and guides I share with clients to help them scale faster on Shopify.
+          </p>
+        </div>
+        <div class="resource-grid">
+          <article class="resource-card">
+            <p class="resource-tag">Playbook</p>
+            <h3>Shopify launch checklist for 30-day go-lives</h3>
+            <p>
+              Step-by-step pre-launch workflow that covers analytics, tax settings, and the theme QA process I run before handing
+              over a store.
+            </p>
+            <a href="#contact" class="resource-link">Get the checklist</a>
+          </article>
+          <article class="resource-card">
+            <p class="resource-tag">Case breakdown</p>
+            <h3>How we lifted SB Shoes' mobile conversion by 52%</h3>
+            <p>
+              A deep dive into experimentation, PDP UX improvements, and the CRO stack that unlocked meaningful revenue gains.
+            </p>
+            <a href="#projects" class="resource-link">Read the breakdown</a>
+          </article>
+          <article class="resource-card">
+            <p class="resource-tag">Workshop</p>
+            <h3>Winning retention flows with Shopify + Klaviyo</h3>
+            <p>
+              Recorded workshop showing merchants how to personalize flows, leverage segments, and nurture post-purchase loyalty.
+            </p>
+            <a href="#contact" class="resource-link">Request access</a>
+          </article>
+        </div>
+      </section>
+
       <!-- Achievements -->
       <section id="achievements" aria-labelledby="achievements-title">
         <div class="section-heading">
@@ -294,6 +415,7 @@
             <figcaption>
               <strong>Hina Fatima</strong>, Founder at Daisy Footwear
             </figcaption>
+            <p class="testimonial-result" aria-label="Result achieved">+27% repeat customers</p>
           </figure>
           <figure>
             <blockquote>
@@ -302,6 +424,7 @@
             <figcaption>
               <strong>Usman Ali</strong>, eCommerce Lead at SB Shoes Online
             </figcaption>
+            <p class="testimonial-result" aria-label="Result achieved">-1.4s page load time</p>
           </figure>
         </div>
       </section>
@@ -394,6 +517,10 @@
             📍 Location:
             <span class="highlight">Bahawalpur, Punjab, Pakistan</span>
           </address>
+          <div class="contact-download">
+            <p>Want a head start before we chat?</p>
+            <a class="btn ghost" href="#" download>Download the discovery workbook</a>
+          </div>
         </div>
       </section>
 
@@ -407,5 +534,58 @@
         <p><a href="#hero">Back to Top ↑</a></p>
       </footer>
     </div>
+
+    <script>
+      const track = document.querySelector('.carousel-track');
+      const cards = track ? Array.from(track.children) : [];
+      const prev = document.querySelector('.carousel-control.prev');
+      const next = document.querySelector('.carousel-control.next');
+      let activeIndex = 0;
+
+      function updateCarousel(index) {
+        if (!track) return;
+        activeIndex = (index + cards.length) % cards.length;
+        track.style.transform = `translateX(-${activeIndex * 100}%)`;
+      }
+
+      function handleControl(direction) {
+        updateCarousel(activeIndex + direction);
+      }
+
+      prev?.addEventListener('click', () => handleControl(-1));
+      next?.addEventListener('click', () => handleControl(1));
+
+      let startX = 0;
+      let isDragging = false;
+
+      track?.addEventListener('pointerdown', (event) => {
+        isDragging = true;
+        startX = event.clientX;
+        track.setPointerCapture(event.pointerId);
+      });
+
+      track?.addEventListener('pointerup', (event) => {
+        if (!isDragging) return;
+        const delta = event.clientX - startX;
+        if (Math.abs(delta) > 40) {
+          handleControl(delta > 0 ? -1 : 1);
+        }
+        isDragging = false;
+        track.releasePointerCapture(event.pointerId);
+      });
+
+      window.addEventListener('keydown', (event) => {
+        if (document.activeElement?.closest('.carousel-viewport')) {
+          if (event.key === 'ArrowRight') {
+            event.preventDefault();
+            handleControl(1);
+          }
+          if (event.key === 'ArrowLeft') {
+            event.preventDefault();
+            handleControl(-1);
+          }
+        }
+      });
+    </script>
   </body>
 </html>
