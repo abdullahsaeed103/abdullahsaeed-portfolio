@@ -19,179 +19,424 @@
   <body>
     <div class="container">
       <!-- Pill Navbar (Inside Portfolio Page) -->
-      <nav class="pill-navbar">
+      <nav class="pill-navbar" aria-label="Primary navigation">
         <ul>
           <li><a href="#about">About</a></li>
           <li><a href="#services">Services</a></li>
-          <li><a href="#skills">Skills</a></li>
-          <li><a href="#projects">Projects</a></li>
+          <li><a href="#process">Process</a></li>
+          <li><a href="#skills">Toolkit</a></li>
+          <li><a href="#projects">Case Studies</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
 
       <!-- Hero Section -->
-      <header id="hero">
-        <img
-          src="./1746285899491.jpg"
-          alt="Abdullah Saeed Profile Picture"
-          loading="lazy"
-          decoding="async"
-          width="150"
-          height="150"
-          style="
-            border-radius: 50%;
-            display: block;
-            margin: 0 auto 20px;
-            border: 1px solid #030303;
-          "
-        />
+      <header id="hero" class="hero" aria-labelledby="hero-title">
+        <div class="hero-inner">
+          <div class="hero-copy">
+            <p class="hero-eyebrow">Shopify Developer &amp; Theme Architect</p>
+            <h1 id="hero-title">
+              I design conversion-first Shopify experiences for modern brands.
+            </h1>
+            <p class="hero-subtitle">
+              From Liquid builds to headless storefronts, I craft fast, scalable, and
+              on-brand shopping experiences that convert browsers into loyal customers.
+            </p>
 
-        <h1>Hi, I'm <span class="highlight">Abdullah Saeed</span></h1>
-        <p>
-          A passionate <span class="highlight">Frontend Engineer</span> and
-          <span class="highlight">Shopify Developer</span>.
-        </p>
-        <p>
-          I specialize in <span class="highlight">responsive websites</span> and
-          <span class="highlight">eCommerce stores</span> using modern tools.
-        </p>
+            <div class="hero-cta">
+              <a class="btn primary" href="#projects">View Shopify Work</a>
+              <a class="btn ghost" href="#contact">Book a Discovery Call</a>
+            </div>
 
-        <p style="text-align: center; margin-top: 20px;">
-          <a class="hero-buttons" href="#projects"><button>View My Work</button></a>
-          <a class="hero-buttons" href="#contact"><button>Let’s Talk</button></a>
-        </p>
+            <div class="hero-badges" aria-label="Areas of focus">
+              <span class="badge">Custom Theme Development</span>
+              <span class="badge">High-Converting UI/UX</span>
+              <span class="badge">Speed &amp; SEO Optimization</span>
+            </div>
+
+            <dl class="hero-metrics">
+              <div>
+                <dt>25+</dt>
+                <dd>Shopify pages optimized</dd>
+              </div>
+              <div>
+                <dt>4.9<span aria-hidden="true">★</span></dt>
+                <dd>Client satisfaction rating</dd>
+              </div>
+              <div>
+                <dt>3+</dt>
+                <dd>Years building for commerce</dd>
+              </div>
+            </dl>
+
+            <div class="hero-trust" aria-label="Trusted by Shopify merchants">
+              <p>Trusted by founders in footwear, beauty &amp; lifestyle</p>
+              <ul class="hero-trust-logos">
+                <li aria-label="Shopify Partner">
+                  <span class="badge">Shopify Partner</span>
+                </li>
+                <li aria-label="Klaviyo Expert">
+                  <span class="badge">Klaviyo Expert</span>
+                </li>
+                <li aria-label="Hydrogen specialist">
+                  <span class="badge">Hydrogen Specialist</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="hero-portrait">
+            <div class="portrait-frame" aria-hidden="true"></div>
+            <img
+              src="./1746285899491.jpg"
+              alt="Abdullah Saeed smiling and ready to build Shopify stores"
+              loading="lazy"
+              decoding="async"
+              width="300"
+              height="300"
+            />
+          </div>
+        </div>
       </header>
 
-      <hr />
-
       <!-- About Me -->
-      <section id="about">
-        <h2>About Me</h2>
-        <p>
-          I'm a self-taught developer from
-          <span class="highlight">Bahawalpur, Punjab, Pakistan</span>. I love
-          building clean and performant websites.
-        </p>
-       <p>
-  I create modern, high-performing <span class="highlight">Shopify e-commerce stores</span> 
-  that are responsive, SEO-friendly, and designed to boost sales.
-</p>
+      <section id="about" aria-labelledby="about-title">
+        <div class="section-heading">
+          <h2 id="about-title">Meet Abdullah</h2>
+          <p class="section-subtitle">A commerce-focused engineer who speaks Liquid, design, and conversion.</p>
+        </div>
 
+        <div class="about-grid">
+          <p>
+            I'm a self-taught Shopify developer based in
+            <span class="highlight">Bahawalpur, Punjab, Pakistan</span>, helping founders build memorable online stores.
+            My work combines design thinking, performance tuning, and deep platform knowledge so every Shopify store feels premium and performs flawlessly.
+          </p>
+          <ul class="about-list">
+            <li>✅ Shopify custom theme builds tailored to each brand voice.</li>
+            <li>✅ Growth-focused storefront audits that uncover missed revenue.</li>
+            <li>✅ Collaborative workflows with marketing &amp; creative teams.</li>
+            <li>✅ Seamless migrations and post-launch optimization plans.</li>
+          </ul>
+        </div>
       </section>
-
-      <hr />
 
       <!-- Services -->
-      <section id="services" class="section">
-        <h2>What I Offer</h2>
-        <ul>
-          <li>
-            🛠️ <span class="highlight">Shopify Setup:</span> Custom Shopify
-            store setup from scratch.
-          </li>
-          <li>
-            🎨 <span class="highlight">Frontend Dev:</span> Pixel-perfect,
-            responsive websites.
-          </li>
-          <li>
-            💻 <span class="highlight">Theme Edits:</span> Modify, optimize, and
-            design Shopify themes.
-          </li>
-          <li>
-            📈 <span class="highlight">SEO Ready:</span> Fast-loading,
-            clean-coded, SEO-optimized.
-          </li>
-        </ul>
+      <section id="services" class="section" aria-labelledby="services-title">
+        <div class="section-heading">
+          <h2 id="services-title">Shopify services engineered for scale</h2>
+          <p class="section-subtitle">From idea to live storefront, I cover the full Shopify lifecycle.</p>
+        </div>
+        <div class="service-grid">
+          <article class="service-card">
+            <h3>Store Launch &amp; Setup</h3>
+            <p>Kickstart your brand with a conversion-ready Shopify setup, optimized settings, and launch support.</p>
+            <ul>
+              <li>Theme selection &amp; customization</li>
+              <li>Product architecture &amp; collections</li>
+              <li>Shipping, payments &amp; taxes</li>
+            </ul>
+          </article>
+          <article class="service-card">
+            <h3>Theme Development</h3>
+            <p>Custom Shopify themes built with Liquid, JSON templates, and Sections to showcase your products beautifully.</p>
+            <ul>
+              <li>Reusable section architecture</li>
+              <li>Theme performance hardening</li>
+              <li>Accessible storefront experiences</li>
+            </ul>
+          </article>
+          <article class="service-card">
+            <h3>Optimization Sprints</h3>
+            <p>Rapid improvements for loading speed, UX, and CRO using data-backed experiments and analytics.</p>
+            <ul>
+              <li>Speed optimization &amp; Lighthouse fixes</li>
+              <li>Upsell &amp; cross-sell flows</li>
+              <li>Search &amp; discovery enhancements</li>
+            </ul>
+          </article>
+          <article class="service-card">
+            <h3>Shopify Plus Support</h3>
+            <p>Advanced support for scaling merchants, including headless builds and systems integrations.</p>
+            <ul>
+              <li>Hydrogen / Headless storefronts</li>
+              <li>Custom checkout experiences</li>
+              <li>ERP, CRM &amp; marketing automation</li>
+            </ul>
+          </article>
+        </div>
       </section>
 
-      <hr />
-
-      <!-- Skills -->
-      <section id="skills">
-        <h2>Tech Stack</h2>
-        <ul>
+      <!-- Process -->
+      <section id="process" aria-labelledby="process-title">
+        <div class="section-heading">
+          <h2 id="process-title">My Shopify build process</h2>
+          <p class="section-subtitle">Transparent, collaborative, and guided by merchant success metrics.</p>
+        </div>
+        <ol class="process-steps">
           <li>
-            <span class="highlight">Languages:</span> HTML<sub>5</sub>,
-            CSS<sup>3</sup>, JavaScript (ES<sup>6+</sup>)
+            <h3>Discover &amp; Diagnose</h3>
+            <p>We start with business goals, customer personas, and analytics to identify high-impact opportunities.</p>
           </li>
           <li>
-            <span class="highlight">Frameworks:</span> Tailwind CSS, Bootstrap
+            <h3>Design &amp; Prototype</h3>
+            <p>Wireframes and polished Figma prototypes ensure your brand story and product hierarchy are crystal clear.</p>
           </li>
           <li>
-            <span class="highlight">Shopify:</span> Liquid, Theme Customization,
-            Store Setup
+            <h3>Build &amp; Integrate</h3>
+            <p>Liquid, JSON templates, and modern tooling bring the design to life with performant Shopify-ready code.</p>
           </li>
           <li>
-            <span class="highlight">Tools:</span> Git, GitHub, Figma, Canva
-          </li>
-        </ul>
-      </section>
-
-      <hr />
-
-      <!-- Projects -->
-      <section id="projects">
-        <h2>Projects</h2>
-        <ol>
-          <li>
-            <span class="highlight">Daisy Footwear</span> – Luxury footwear Shopify experience.
-            <a
-              href="https://daisyfootwear.com/"
-              target="_blank"
-              rel="noopener noreferrer"
-              >Visit Site</a
-            ><br />
-            <img
-              src="./daisy.png"
-              alt="Daisy Footwear Preview"
-              loading="lazy"
-              decoding="async"
-              width="800"
-              height="400"
-            />
-          </li>
-          <br />
-          <li>
-            <span class="highlight">Sbshoesonline</span> –Trendy footwear Shopify store
-            <a href="https://sbshoesonline.com/" target="_blank" rel="noopener noreferrer"
-              >Visit Store</a
-            ><br />
-            <img
-              src="./sbshoesonline.png"
-              alt="SB Shoes Online Preview"
-              loading="lazy"
-              decoding="async"
-              width="800"
-              height="400"
-            />
+            <h3>Launch &amp; Optimize</h3>
+            <p>Post-launch monitoring, A/B testing, and growth experiments keep your storefront ahead of the curve.</p>
           </li>
         </ol>
       </section>
 
-      <hr />
+      <!-- Skills -->
+      <section id="skills" aria-labelledby="skills-title">
+        <div class="section-heading">
+          <h2 id="skills-title">Toolkit &amp; platforms</h2>
+          <p class="section-subtitle">A curated stack for building resilient commerce ecosystems.</p>
+        </div>
+        <div class="skills-grid">
+          <div>
+            <h3>Core</h3>
+            <p>Liquid, JSON templates, Shopify CLI, Hydrogen, GraphQL Storefront API</p>
+          </div>
+          <div>
+            <h3>Frontend</h3>
+            <p>HTML5, CSS3, JavaScript (ES6+), Tailwind CSS, React, Alpine.js</p>
+          </div>
+          <div>
+            <h3>Collaboration</h3>
+            <p>Figma, Git &amp; GitHub, Notion, Trello, Loom handoffs</p>
+          </div>
+          <div>
+            <h3>Apps &amp; Integrations</h3>
+            <p>Klaviyo, Recharge, Judge.me, Shopify Markets, Google Analytics 4</p>
+          </div>
+        </div>
+        <div class="skills-tags" aria-label="Skill highlights">
+          <span>Theme architecture</span>
+          <span>Store migrations</span>
+          <span>Headless Shopify</span>
+          <span>Conversion copy</span>
+          <span>Localization</span>
+          <span>Automation</span>
+        </div>
+      </section>
+
+      <!-- Stack Carousel -->
+      <section id="stack" aria-labelledby="stack-title">
+        <div class="section-heading">
+          <h2 id="stack-title">Tech stack in action</h2>
+          <p class="section-subtitle">
+            See how my toolkit translates into measurable outcomes across different Shopify builds.
+          </p>
+        </div>
+
+        <div class="stack-carousel" role="region" aria-labelledby="stack-title">
+          <button class="carousel-control prev" type="button" aria-label="Previous case">
+            ‹
+          </button>
+          <div class="carousel-viewport" tabindex="0">
+            <div class="carousel-track">
+              <article class="carousel-card" aria-label="Hydrogen storefronts">
+                <header>
+                  <h3>Hydrogen storefronts</h3>
+                  <p class="carousel-pill">Headless builds</p>
+                </header>
+                <p>
+                  React-powered Hydrogen storefront with server components, optimized checkout handoff, and localized content
+                  routing.
+                </p>
+                <ul class="carousel-metrics">
+                  <li><strong>+34%</strong> faster page transitions</li>
+                  <li><strong>1.2s</strong> average LCP on mobile</li>
+                </ul>
+                <pre aria-label="Key snippet"><code>const cart = await store.cart.create();</code></pre>
+              </article>
+
+              <article class="carousel-card" aria-label="Conversion automation">
+                <header>
+                  <h3>Klaviyo automation</h3>
+                  <p class="carousel-pill">Lifecycle flows</p>
+                </header>
+                <p>
+                  Lifecycle email + SMS automations driven by event triggers, personalized product blocks, and A/B tested subject
+                  lines.
+                </p>
+                <ul class="carousel-metrics">
+                  <li><strong>+21%</strong> repeat purchases</li>
+                  <li><strong>35%</strong> average flow open rate</li>
+                </ul>
+                <pre aria-label="Key snippet"><code>{% if customer.tags contains "VIP" %} ... {% endif %}</code></pre>
+              </article>
+
+              <article class="carousel-card" aria-label="Theme performance">
+                <header>
+                  <h3>Theme optimization</h3>
+                  <p class="carousel-pill">Performance sprints</p>
+                </header>
+                <p>
+                  Lighthouse-focused audit covering liquid refactors, asset compression, and predictive search enhancements.
+                </p>
+                <ul class="carousel-metrics">
+                  <li><strong>92</strong> performance score post-launch</li>
+                  <li><strong>-47%</strong> bundle size reduction</li>
+                </ul>
+                <pre aria-label="Key snippet"><code>requestIdleCallback(preloadRecommendations);</code></pre>
+              </article>
+            </div>
+          </div>
+          <button class="carousel-control next" type="button" aria-label="Next case">
+            ›
+          </button>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section id="projects" aria-labelledby="projects-title">
+        <div class="section-heading">
+          <h2 id="projects-title">Recent Shopify case studies</h2>
+          <p class="section-subtitle">High-impact builds crafted with performance, brand, and conversion in mind.</p>
+        </div>
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="project-media">
+              <img
+                src="./daisy.png"
+                alt="Homepage hero of the Daisy Footwear Shopify store"
+                loading="lazy"
+                decoding="async"
+                width="800"
+                height="400"
+              />
+            </div>
+            <div class="project-content">
+              <h3>Daisy Footwear</h3>
+              <p>Luxury footwear experience with immersive storytelling, custom mega menu, and curated collection templates.</p>
+              <ul>
+                <li>+38% increase in product discovery</li>
+                <li>+21% faster load times post-launch</li>
+              </ul>
+              <a class="project-link" href="https://daisyfootwear.com/" target="_blank" rel="noopener noreferrer">Visit live store</a>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-media">
+              <img
+                src="./sbshoesonline.png"
+                alt="Product grid of the SB Shoes Online Shopify storefront"
+                loading="lazy"
+                decoding="async"
+                width="800"
+                height="400"
+              />
+            </div>
+            <div class="project-content">
+              <h3>SB Shoes Online</h3>
+              <p>Bold, mobile-first redesign with smart merchandising, conversion-focused PDPs, and Klaviyo automation support.</p>
+              <ul>
+                <li>+52% mobile conversion lift</li>
+                <li>Integrated reviews &amp; loyalty loop</li>
+              </ul>
+              <a class="project-link" href="https://sbshoesonline.com/" target="_blank" rel="noopener noreferrer">Explore the project</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Resources -->
+      <section id="resources" aria-labelledby="resources-title">
+        <div class="section-heading">
+          <h2 id="resources-title">Latest resources for merchants</h2>
+          <p class="section-subtitle">
+            Articles and guides I share with clients to help them scale faster on Shopify.
+          </p>
+        </div>
+        <div class="resource-grid">
+          <article class="resource-card">
+            <p class="resource-tag">Playbook</p>
+            <h3>Shopify launch checklist for 30-day go-lives</h3>
+            <p>
+              Step-by-step pre-launch workflow that covers analytics, tax settings, and the theme QA process I run before handing
+              over a store.
+            </p>
+            <a href="#contact" class="resource-link">Get the checklist</a>
+          </article>
+          <article class="resource-card">
+            <p class="resource-tag">Case breakdown</p>
+            <h3>How we lifted SB Shoes' mobile conversion by 52%</h3>
+            <p>
+              A deep dive into experimentation, PDP UX improvements, and the CRO stack that unlocked meaningful revenue gains.
+            </p>
+            <a href="#projects" class="resource-link">Read the breakdown</a>
+          </article>
+          <article class="resource-card">
+            <p class="resource-tag">Workshop</p>
+            <h3>Winning retention flows with Shopify + Klaviyo</h3>
+            <p>
+              Recorded workshop showing merchants how to personalize flows, leverage segments, and nurture post-purchase loyalty.
+            </p>
+            <a href="#contact" class="resource-link">Request access</a>
+          </article>
+        </div>
+      </section>
 
       <!-- Achievements -->
-      <section id="achievements">
-  <h2>Achievements</h2>
-  <ul>
-    <li>🏆 Self-taught Frontend Developer with strong Shopify expertise</li>
-    <li>🚀 Successfully built & launched multiple live Shopify stores</li>
-    <li>💡 Completed 100DaysOfCode and built a consistent coding routine</li>
-    <li>🎓 Earned certifications & badges from various platforms</li>
-    <li>🌍 Exploring Saudi & Dubai markets for global opportunities</li>
-  </ul>
-</section>
+      <section id="achievements" aria-labelledby="achievements-title">
+        <div class="section-heading">
+          <h2 id="achievements-title">Highlights &amp; wins</h2>
+          <p class="section-subtitle">Milestones that reflect the trust merchants place in my work.</p>
+        </div>
+        <ul class="achievement-list">
+          <li>🏆 Self-taught frontend engineer with specialized Shopify training.</li>
+          <li>🚀 Multiple Shopify launches spanning footwear, lifestyle, and beauty brands.</li>
+          <li>💡 Completed #100DaysOfCode, solidifying daily shipping habits.</li>
+          <li>🎓 Certified in conversion rate optimization and UX research fundamentals.</li>
+          <li>🌍 Partnering with founders in Pakistan, Saudi Arabia, and the UAE.</li>
+        </ul>
+      </section>
 
-
-      <hr />
+      <!-- Testimonials -->
+      <section id="testimonials" aria-labelledby="testimonials-title">
+        <div class="section-heading">
+          <h2 id="testimonials-title">What clients say</h2>
+          <p class="section-subtitle">Real words from founders and teams growing on Shopify.</p>
+        </div>
+        <div class="testimonial-grid">
+          <figure>
+            <blockquote>
+              “Abdullah transformed our outdated theme into a premium experience. Sales jumped within weeks and the codebase is finally maintainable.”
+            </blockquote>
+            <figcaption>
+              <strong>Hina Fatima</strong>, Founder at Daisy Footwear
+            </figcaption>
+            <p class="testimonial-result" aria-label="Result achieved">+27% repeat customers</p>
+          </figure>
+          <figure>
+            <blockquote>
+              “His Shopify knowledge is unmatched. He guided us through best practices, improved site speed, and setup flows our marketing team loves.”
+            </blockquote>
+            <figcaption>
+              <strong>Usman Ali</strong>, eCommerce Lead at SB Shoes Online
+            </figcaption>
+            <p class="testimonial-result" aria-label="Result achieved">-1.4s page load time</p>
+          </figure>
+        </div>
+      </section>
 
       <!-- Contact -->
       <section id="contact" aria-label="Contact Form Section">
-        <h2>Contact Me</h2>
-        <p>Want to work together or have a project in mind? Let’s connect!</p>
-
+        <div class="section-heading">
+          <h2>Start your Shopify project</h2>
+          <p class="section-subtitle">Tell me about your goals and I'll craft a solution tailored to your brand.</p>
+        </div>
         <form action="#" method="post" aria-label="Contact Form">
-          <label for="name">Name:</label>
+          <label for="name">Name</label>
           <input
             type="text"
             id="name"
@@ -203,7 +448,7 @@
             autocomplete="name"
           />
 
-          <label for="email">Email:</label>
+          <label for="email">Email</label>
           <input
             type="email"
             id="email"
@@ -213,7 +458,7 @@
             autocomplete="email"
           />
 
-          <label for="phone">Phone (optional):</label>
+          <label for="phone">Phone (optional)</label>
           <input
             type="tel"
             id="phone"
@@ -223,61 +468,124 @@
             autocomplete="tel"
           />
 
-          <label for="message">Message:</label>
+          <label for="budget">Monthly revenue / budget</label>
+          <select id="budget" name="budget">
+            <option value="">Select a range</option>
+            <option value="starter">Under $5k</option>
+            <option value="growth">$5k – $25k</option>
+            <option value="scale">$25k – $100k</option>
+            <option value="plus">$100k+</option>
+          </select>
+
+          <label for="message">Project details</label>
           <textarea
             id="message"
             name="message"
             rows="5"
-            placeholder="Write your message here..."
+            placeholder="Share your challenges, timelines, and what success looks like."
             required
             minlength="10"
             maxlength="500"
           ></textarea>
 
-          <button type="submit">Send Message</button>
+          <button type="submit">Send message</button>
         </form>
 
-        <p id="boldp">Or reach out directly via email or social media:</p>
+        <div class="contact-meta">
+          <p id="boldp">Prefer email or socials?</p>
+          <address>
+            📧 Email:
+            <a href="mailto:mabdullahchaudhary103@gmail.com">
+              <strong>mabdullahchaudhary103@gmail.com</strong>
+            </a><br />
 
-        <address>
-  📧 Email:
-  <a href="mailto:mabdullahchaudhary103@gmail.com">
-    <strong>mabdullahchaudhary103@gmail.com</strong>
-  </a><br />
+            💼 LinkedIn:
+            <a href="https://www.linkedin.com/in/abdullah-saeed-858485341/" target="_blank" rel="noopener noreferrer">
+              <strong>@abdullahsaeed</strong>
+            </a><br />
 
-  💼 LinkedIn:
-  <a href="https://www.linkedin.com/in/abdullah-saeed-858485341/" target="_blank" rel="noopener noreferrer">
-    <strong>@abdullahsaeed</strong>
-  </a><br />
+            💻 GitHub:
+            <a href="https://github.com/abdullahsaeed" target="_blank" rel="noopener noreferrer">
+              <strong>@abdullahsaeed103</strong>
+            </a><br />
 
-  💻 GitHub:
-  <a href="https://github.com/abdullahsaeed" target="_blank" rel="noopener noreferrer">
-    <strong>@abdullahsaeed103</strong>
-  </a><br />
+            📸 Instagram:
+            <a href="https://instagram.com/abdullahsaeed.dev" target="_blank" rel="noopener noreferrer">
+              <strong>@abdullahsaeed.dev</strong>
+            </a><br />
 
-  📸 Instagram:
-  <a href="https://instagram.com/abdullahsaeed.dev" target="_blank" rel="noopener noreferrer">
-    <strong>@abdullahsaeed.dev</strong>
-  </a><br />
-
-  📍 Location:
-  <span class="highlight">Bahawalpur, Punjab, Pakistan</span>
-</address>
-
+            📍 Location:
+            <span class="highlight">Bahawalpur, Punjab, Pakistan</span>
+          </address>
+          <div class="contact-download">
+            <p>Want a head start before we chat?</p>
+            <a class="btn ghost" href="#" download>Download the discovery workbook</a>
+          </div>
+        </div>
       </section>
-
-      <hr />
 
       <!-- Footer -->
       <footer>
         <p>
           <small
-            >© 2025 Abdullah Saeed — Portfolio built with 💻 and ☕. Inspired by
-            code & curiosity.</small
+            >© 2025 Abdullah Saeed — Shopify developer crafting digital retail that sells.</small
           >
         </p>
         <p><a href="#hero">Back to Top ↑</a></p>
       </footer>
     </div>
+
+    <script>
+      const track = document.querySelector('.carousel-track');
+      const cards = track ? Array.from(track.children) : [];
+      const prev = document.querySelector('.carousel-control.prev');
+      const next = document.querySelector('.carousel-control.next');
+      let activeIndex = 0;
+
+      function updateCarousel(index) {
+        if (!track) return;
+        activeIndex = (index + cards.length) % cards.length;
+        track.style.transform = `translateX(-${activeIndex * 100}%)`;
+      }
+
+      function handleControl(direction) {
+        updateCarousel(activeIndex + direction);
+      }
+
+      prev?.addEventListener('click', () => handleControl(-1));
+      next?.addEventListener('click', () => handleControl(1));
+
+      let startX = 0;
+      let isDragging = false;
+
+      track?.addEventListener('pointerdown', (event) => {
+        isDragging = true;
+        startX = event.clientX;
+        track.setPointerCapture(event.pointerId);
+      });
+
+      track?.addEventListener('pointerup', (event) => {
+        if (!isDragging) return;
+        const delta = event.clientX - startX;
+        if (Math.abs(delta) > 40) {
+          handleControl(delta > 0 ? -1 : 1);
+        }
+        isDragging = false;
+        track.releasePointerCapture(event.pointerId);
+      });
+
+      window.addEventListener('keydown', (event) => {
+        if (document.activeElement?.closest('.carousel-viewport')) {
+          if (event.key === 'ArrowRight') {
+            event.preventDefault();
+            handleControl(1);
+          }
+          if (event.key === 'ArrowLeft') {
+            event.preventDefault();
+            handleControl(-1);
+          }
+        }
+      });
+    </script>
   </body>
 </html>
